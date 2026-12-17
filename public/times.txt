@@ -1,0 +1,55 @@
+heat 1
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 2
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 3
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 4
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 5
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 6
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
+
+heat 7
+1. China - 1:47.82
+2. Thailand - 1:48.75
+3. USA - 1:51.11
+4. Canada - 1:51.75
+5. Taiwan - 1:52.03
+6. Italy - 1:57.54
